@@ -9,7 +9,7 @@ I work at the intersection of supply chain operations, optimization, and enterpr
 #### Languages & Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,ts,js,react,nextjs,vue,nestjs,nodejs,tailwind,html,css,postgres,sqlite,supabase,docker,aws,git,githubactions,linux,arch,figma,notion,latex&perline=12&theme=light" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=py,fastapi,ts,js,react,nextjs,vue,nestjs,nodejs,tailwind,html,css,postgres,sqlite,supabase,docker,aws,git,githubactions,linux,figma,notion,latex&perline=12&theme=light" alt="Tech Stack" />
 </p>
 
 <p align="center">
