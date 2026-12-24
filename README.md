@@ -10,7 +10,7 @@ I work at the intersection of supply chain operations, optimization, and enterpr
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,fastapi,sqlite,supabase,docker,git,githubactions,aws,js,html,css,latex,notion,figma&theme=light" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=py,fastapi,ts,js,react,nextjs,vue,nestjs,nodejs,tailwind,html,css,sqlite,supabase,docker,git,githubactions,aws,latex,notion,figma&perline=11&theme=light" alt="Tech Stack" />
   </a>
 </p>
 
@@ -24,9 +24,9 @@ Outside open source, I configure Odoo ERP/CRM, build custom business web apps, a
 #### GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sambovix&layout=compact&title_color=183456&text_color=334155&bg_color=ffffff&border_color=d0d7de" alt="Most Used Languages" />
+  <img height="165" src="./profile/top-langs.svg" alt="Most Used Languages" />
   &nbsp;
-  <img height="165" src="https://streak-stats.demolab.com/?user=sambovix&ring=183456&fire=1D62A0&currStreakNum=183456&sideNums=183456&currStreakLabel=1D62A0&sideLabels=334155&dates=64748b&stroke=d0d7de&border=d0d7de&background=ffffff" alt="GitHub Streak" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=sambovix&timezone=Africa/Algiers&ring=183456&fire=1D62A0&currStreakNum=183456&sideNums=183456&currStreakLabel=1D62A0&sideLabels=334155&dates=64748b&stroke=d0d7de&border=d0d7de&background=ffffff" alt="GitHub Streak" />
 </p>
 
 ---
