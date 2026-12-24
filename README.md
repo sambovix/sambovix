@@ -9,7 +9,18 @@ I work at the intersection of supply chain operations, optimization, and enterpr
 #### Languages & Tech Stack
 
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,fastapi,streamlit,pbi,excel,sqlserver,sqlite,supabase,postgresql,docker,aws,git,githubactions,typescript,javascript,react,nextjs,vuejs,nestjs,nodejs,tailwindcss,linux,fedora,arch,claude,gemini,antigravity,cursor,n8n,figma,framer,affinity,notion,latex&perline=12&theme=light" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=py,fastapi,ts,js,react,nextjs,vue,nestjs,nodejs,tailwind,html,css,postgres,sqlite,supabase,docker,aws,git,githubactions,linux,arch,figma,notion,latex&perline=12&theme=light" alt="Tech Stack" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white" alt="Fedora" />
 </p>
 
 #### Selected Public Work
