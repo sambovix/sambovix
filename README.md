@@ -9,9 +9,7 @@ I work at the intersection of supply chain operations, optimization, and enterpr
 #### Languages & Tech Stack
 
 <p align="center">
-  <a href="https://go-skill-icons.vercel.app">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=python,fastapi,streamlit,pbi,excel,sqlserver,sqlite,supabase,postgresql,docker,aws,git,githubactions,typescript,javascript,react,nextjs,vuejs,nestjs,nodejs,tailwindcss,linux,fedora,arch,claude,gemini,antigravity,cursor,n8n,figma,framer,affinity,notion,latex&perline=12&theme=light" alt="Tech Stack" />
-  </a>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,fastapi,streamlit,pbi,excel,sqlserver,sqlite,supabase,postgresql,docker,aws,git,githubactions,typescript,javascript,react,nextjs,vuejs,nestjs,nodejs,tailwindcss,linux,fedora,arch,claude,gemini,antigravity,cursor,n8n,figma,framer,affinity,notion,latex&perline=12&theme=light" alt="Tech Stack" />
 </p>
 
 #### Selected Public Work
