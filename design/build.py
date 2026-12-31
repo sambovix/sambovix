@@ -377,14 +377,23 @@ def button(label, c, solid):
     return round(w), draw
 
 
+def panel(w, h, draw, pad=20):
+    """Own background behind a drawing. The browser picks dark or light from the computer's setting, which can
+    differ from the GitHub theme: without a background the dark ink then lands on a white page."""
+    return lambda t: f'<rect width="{w + 2 * pad}" height="{h + 2 * pad}" rx="28" fill="{t["bg"]}"/><g transform="translate({pad} {pad})">{draw(t)}</g>'
+
+
 if __name__ == "__main__":
+    def save_panel(name, w, h, draw, title):
+        save(OUT, name, w + 40, h + 40, panel(w, h, draw), THEMES, title, CSS)
+
     NAME = "MOHAMED AYATI as a supply chain: procurement, production, warehousing, delivery, and the information system that steers it"
-    save(OUT, "signature", 1520, 976, signature, THEMES, NAME, CSS)
-    save(OUT, "signature-phone", 1520, 1060, lambda t: signature(t, True), THEMES, NAME, CSS)
-    save(OUT, "system", 1520, 760, system, THEMES, "Supply chain operations connected to operations research, data, AI, ERP and web", CSS)
-    save(OUT, "system-phone", 760, 1690, system_phone, THEMES, "Supply chain operations connected to operations research, data, AI, ERP and web", CSS)
-    save(OUT, "stack", 1520, 960, stack, THEMES, "Languages and tech stack", CSS)
-    save(OUT, "stack-phone", 760, 1900, stack_phone, THEMES, "Languages and tech stack", CSS)
+    save_panel("signature", 1520, 976, signature, NAME)
+    save_panel("signature-phone", 1520, 1060, lambda t: signature(t, True), NAME)
+    save_panel("system", 1520, 760, system, "Supply chain operations connected to operations research, data, AI, ERP and web")
+    save_panel("system-phone", 760, 1690, system_phone, "Supply chain operations connected to operations research, data, AI, ERP and web")
+    save_panel("stack", 1520, 960, stack, "Languages and tech stack")
+    save_panel("stack-phone", 760, 1900, stack_phone, "Languages and tech stack")
     for n, f, a, b, ti in (("waypoint", waypoint, (1520, 700), (760, 1000), "RouteOptim: optimized delivery routes in Algiers"), ("routezone", network, (1520, 640), (760, 900), "routezone: two-echelon warehouse network in Algeria")):
         save(OUT, n, *a, f, POSTER, ti, CSS); save(OUT, n + "-phone", *b, lambda t, f=f: f(t, True), POSTER, ti, CSS)
     for n, l, c, s in (("site", "devaultos.me", "blue", True), ("linkedin", "LinkedIn", "blue", False), ("x", "X", "blue", False), ("mail", "contact@devaultos.me", "orange", False)):
