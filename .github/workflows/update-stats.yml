@@ -24,25 +24,9 @@ jobs:
           token: ${{ secrets.PROFILE_STATS_TOKEN }}
           fail_on_error: true
 
-      - name: Derive the dark version
-        run: >-
-          sed -e 's/#183456/#5B9DFF/g' -e 's/#334155/#F0F6FC/g' -e 's/#d0d7de/#3A4656/g'
-          -e 's/fill="#ffffff"/fill="#0D1117"/g' profile/top-langs.svg > profile/top-langs-dark.svg
-
-      - name: Set up Python
-        uses: actions/setup-python@v6
-        with:
-          python-version: "3.13"
-
-      - name: Draw the contributions card
-        continue-on-error: true
-        run: |
-          pip install --quiet fonttools==4.66.1 uharfbuzz==0.57.0
-          python design/activity.py sambovix
-
       - name: Commit updated SVG
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git diff --staged --quiet || (git commit -m "chore: update profile stats" && git push)
+          git add profile/top-langs.svg
+          git diff --staged --quiet || (git commit -m "chore: update language stats" && git push)

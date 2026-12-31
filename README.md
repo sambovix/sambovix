@@ -1,81 +1,81 @@
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/signature-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/signature-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
-  <img src="assets/signature-light.svg" width="100%" alt="Mohamed AYATI. The full name is a supply chain. Procurement: a ship brings the raw material that forms M and O. Production: machines turn it into the products that form H and A. Warehousing: a crane stacks the crates that form M, E and D. Delivery: three vehicles leave the depot and their numbered stops draw AYATI. Information system: data from every delivery flows through ERP, data and AI into decisions, which go back to procurement." />
-</picture>
+# Mohamed AYATI
 
-### I work at the intersection of supply chain operations, information systems, and data-driven decision tools. Based in Algiers.
+I work at the intersection of supply chain operations, information systems, and data-driven decision tools. M2 Supply Chain Management candidate at **HEC Alger**, based in Algiers.
 
-M2 Supply Chain Management candidate at **HEC Alger** · Open to Supply Chain Systems, Data & ERP opportunities · [devaultos.me](https://devaultos.me)
+Open to Supply Chain Systems, Data & ERP opportunities: [contact@devaultos.me](mailto:contact@devaultos.me)
 
-<br>
+## Work
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/system-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/system-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/system-dark.svg">
-  <img src="assets/system-light.svg" width="100%" alt="Architecture diagram connecting supply chain operations (logistics and distribution, production and inventory, procurement and sourcing) to operations research, data, AI, ERP, and business web applications, and to their deliverables: optimized and sustainable ops, live dashboards and decision tools, custom web and ERP platforms. Engineering standards: Git, testing, CI/CD, Docker, cloud." />
-</picture>
+### [waypoint-vrp](https://github.com/sambovix/waypoint-vrp)
 
-## Languages & Tech Stack
-
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/stack-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Odoo, n8n, Claude, Gemini, Antigravity, Figma, Notion. PostgreSQL, SQLite, Supabase, SQL Server, Power BI, Streamlit. Python, TypeScript, JavaScript, HTML, CSS, LaTeX. FastAPI, React, Next.js, Vue, Astro, NestJS, Node.js, Tailwind. Docker, AWS, Cloudflare, Git, GitHub Actions, Linux, Fedora, VS Code." />
-</picture>
-
-## Selected Public Work
+**Which vehicle goes where, and in what order?**
 
 <a href="https://github.com/sambovix/waypoint-vrp">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/waypoint-phone-dark.svg">
-    <source media="(max-width: 600px)" srcset="assets/waypoint-phone-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/waypoint-dark.svg">
-    <img src="assets/waypoint-light.svg" width="100%" alt="RouteOptim on the Algiers benchmark: 19 stops served by three optimized vehicle routes, 125.5 km before optimization and 75.0 km after, 40.3% less distance." />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/algiers-phone-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/algiers-phone-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/algiers-dark.svg">
+    <img src="assets/algiers-light.svg" width="100%" alt="Two maps of the same 19 deliveries in Algiers at the same scale. On the left, one vehicle visits them in the order of the list: 125.5 km of crossing lines. On the right, three vehicles follow the routes the solver found: 74.9 km in three clean loops." />
   </picture>
 </a>
 
-**[waypoint-vrp](https://github.com/sambovix/waypoint-vrp)** (RouteOptim): multi-variant fleet routing solver in Python and Google OR-Tools (**-40.3% distance** on the Algiers benchmark), tracking fuel burn, operating costs, and Scope 1 CO2, shipped with a FastAPI REST API, Docker, and CI. Live app at [routeoptim.streamlit.app](https://routeoptim.streamlit.app).
+**Solution:** a fleet routing solver for five problem variants, from a single tour to time windows, several depots, and pickup and delivery.
+
+**Result:** 40.3% less distance on 19 sample deliveries in Algiers, against a simple baseline that follows the list order.
+
+**Helps decide:** how many vehicles to send, which stops each one takes, and what the plan costs in fuel, money and Scope 1 CO2.
+
+**Built with:** Python, Google OR-Tools, FastAPI, Streamlit, Docker, CI.
+
+[Try it live](https://routeoptim.streamlit.app)
 
 <br>
+
+### [routezone](https://github.com/sambovix/routezone)
+
+**Which warehouses should stay open, and what if one fails?**
 
 <a href="https://github.com/sambovix/routezone">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/routezone-phone-dark.svg">
-    <source media="(max-width: 600px)" srcset="assets/routezone-phone-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/routezone-dark.svg">
-    <img src="assets/routezone-light.svg" width="100%" alt="routezone on its Algeria demo network: warehouses open in Alger and Constantine, closed candidates in Oran and Annaba, supplied through Bejaia and serving Setif and Batna." />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/algeria-phone-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/algeria-phone-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/algeria-dark.svg">
+    <img src="assets/algeria-light.svg" width="100%" alt="Map of northern Algeria. Of four candidate warehouses, Algiers and Constantine are open; Oran and Annaba stay closed. Algiers serves Oran and Setif, Constantine serves Annaba and Batna, and the port of Bejaia supplies Constantine." />
   </picture>
 </a>
 
-**[routezone](https://github.com/sambovix/routezone)**: two-echelon warehouse location and supply chain network optimizer (MILP / CFLP) with total landed cost modeling and N-1 resilience checks.
+**Solution:** a two-echelon warehouse location and network optimizer (MILP / CFLP), based on total landed cost.
+
+**Result:** on the Algeria example, the cheapest plan opens 2 of the 4 candidate warehouses, Algiers and Constantine.
+
+**Helps decide:** which warehouses to open, which cities each one serves, and how the network holds if fuel, demand or a site changes (N-1 resilience).
+
+**Built with:** Python, Google OR-Tools, Streamlit.
+
+[Try it live](https://routezone.streamlit.app)
 
 <br>
 
-Outside open source, I configure Odoo ERP/CRM, build custom business web apps, and automate operational workflows through [DEVAULT](https://devaultos.me).
+### [DEVAULT](https://devaultos.me)
 
-## GitHub Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/top-langs-dark.svg">
-    <img height="165" src="profile/top-langs.svg" alt="Most used programming languages across repositories" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/activity-dark.svg">
-    <img height="165" src="profile/activity-light.svg" alt="GitHub contributions over the last year, stacked month by month, with active days and longest streak" />
-  </picture>
-</p>
+Outside open source, I configure Odoo ERP/CRM, build custom business web apps, and automate operational workflows.
 
 <br>
 
-<p align="center">
-  <a href="https://devaultos.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-site-dark.svg"><img src="assets/link-site-light.svg" height="36" alt="devaultos.me" /></picture></a>
-  <a href="https://linkedin.com/in/sambovic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="36" alt="LinkedIn" /></picture></a>
-  <a href="https://x.com/sambovix"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-x-dark.svg"><img src="assets/link-x-light.svg" height="36" alt="X" /></picture></a>
-  <a href="mailto:contact@devaultos.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-mail-dark.svg"><img src="assets/link-mail-light.svg" height="36" alt="contact@devaultos.me" /></picture></a>
-</p>
+## Tools
+
+**Optimization and data**<br>
+Python, Google OR-Tools, Power BI, Streamlit
+
+**ERP, automation and AI**<br>
+Odoo, n8n, Claude, Gemini, Antigravity
+
+**Databases**<br>
+SQL Server, PostgreSQL, Supabase
+
+**Web and cloud**<br>
+TypeScript, FastAPI, NestJS, Next.js, React, Vue, Astro, Docker, GitHub Actions, AWS, Cloudflare
+
+<br>
+
+[devaultos.me](https://devaultos.me) · [LinkedIn](https://linkedin.com/in/sambovic) · [X](https://x.com/sambovix)
