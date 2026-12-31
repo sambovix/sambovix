@@ -64,17 +64,23 @@ Outside open source, I configure Odoo ERP/CRM, build custom business web apps, a
 
 ## Tools
 
-**Optimization and data**<br>
-Python, Google OR-Tools, Power BI, Streamlit
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/tools-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
+  <img src="assets/tools-light.svg" width="100%" alt="Optimization and data: Python, Google OR-Tools, Power BI, Streamlit. ERP, automation and AI: Odoo, n8n, Claude, Gemini, Antigravity. Databases: SQL Server, PostgreSQL, Supabase. Web and cloud: TypeScript, FastAPI, NestJS, Next.js, React, Vue, Astro, Docker, GitHub Actions, AWS, Cloudflare." />
+</picture>
 
-**ERP, automation and AI**<br>
-Odoo, n8n, Claude, Gemini, Antigravity
+<br>
 
-**Databases**<br>
-SQL Server, PostgreSQL, Supabase
+## Activity
 
-**Web and cloud**<br>
-TypeScript, FastAPI, NestJS, Next.js, React, Vue, Astro, Docker, GitHub Actions, AWS, Cloudflare
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/metrics-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/metrics-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
+  <img src="assets/metrics-light.svg" width="100%" alt="One year of GitHub contributions, one column per day, with active days, best run, and busiest day and month. Updated every night." />
+</picture>
 
 <br>
 

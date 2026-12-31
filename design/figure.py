@@ -1,4 +1,5 @@
-"""Draws the two figures of the profile README: the Algiers sample of waypoint-vrp and the Algeria example of routezone.
+"""Draws the fixed figures of the profile README: the Algiers sample of waypoint-vrp, the Algeria example of routezone
+and the tools. The activity card is in metrics.py.
 
     pip install fonttools==4.66.1 uharfbuzz==0.57.0
     python design/figure.py
@@ -6,18 +7,16 @@
 Coordinates come from the sample data of each project. The two Algiers maps share one scale. Distances are straight lines x 1.30,
 the default road factor of the solver, and are computed here rather than typed in.
 """
-import csv, math
+import csv, json, math
 from pathlib import Path
-from svgkit import Font, save, text, width
+from style import THEMES, regular, strong
+from svgkit import save, text, width
 
 HERE = Path(__file__).resolve().parent
-regular, strong = Font("BarlowSemiCondensed-400"), Font("BarlowSemiCondensed-600")
 STOPS = {r["id"]: (float(r["latitude"]), float(r["longitude"])) for r in csv.DictReader((HERE / "data/algiers_stops.csv").open())}
 DEPOT, FACTOR = "depot_dz", 1.30
 LISTED = [DEPOT, *[k for k in STOPS if k != DEPOT], DEPOT]
 SOLVED = [[DEPOT, *r.split(), DEPOT] for r in ("D11 D13 D18 D15 D12 D19 D05 D16", "D14 D09 D08 D04 D10 D03 D02", "D07 D17 D01 D06")]
-THEMES = {"light": dict(bg="#FFFFFF", ink="#1F2328", soft="#59636E", line="#8C959F", accent="#00663A"),
-          "dark": dict(bg="#0D1117", ink="#F0F6FC", soft="#9198A1", line="#6E7681", accent="#3DBE82")}
 
 LAT0, LON0 = max(a for a, _ in STOPS.values()), min(b for _, b in STOPS.values())
 KM_LAT, KM_LON = 111.195, 111.195 * math.cos(math.radians(36.73))
@@ -128,3 +127,34 @@ def network(t, w, h, x, y, k, size, stacked):
 PLAN = "Algeria example: the cheapest plan opens 2 of the 4 candidate warehouses, Algiers and Constantine"
 save(HERE.parent / "assets", "algeria", 1600, 610, lambda t: network(t, 1600, 610, 40, 190, 1.93, 28, False), THEMES, PLAN)
 save(HERE.parent / "assets", "algeria-phone", 780, 560, lambda t: network(t, 780, 560, 34, 215, .80, 32, True), THEMES, PLAN)
+
+
+# Tools: one colour for every logo, so that no brand shouts louder than the work above. Logos: Simple Icons (CC0),
+# except Antigravity, traced from its official mark.
+ICONS = json.loads((HERE / "data/icons.json").read_text("utf-8"))
+TOOLS = [("Optimization and data", [("python", "Python"), ("google", "Google OR-Tools"), ("powerbi", "Power BI"), ("streamlit", "Streamlit")]),
+         ("ERP, automation and AI", [("odoo", "Odoo"), ("n8n", "n8n"), ("claude", "Claude"), ("googlegemini", "Gemini"), ("antigravity", "Antigravity")]),
+         ("Databases", [("microsoftsqlserver", "SQL Server"), ("postgresql", "PostgreSQL"), ("supabase", "Supabase")]),
+         ("Web and cloud", [("typescript", "TypeScript"), ("fastapi", "FastAPI"), ("nestjs", "NestJS"), ("nextdotjs", "Next.js"), ("react", "React"), ("vuedotjs", "Vue"),
+                            ("astro", "Astro"), ("docker", "Docker"), ("githubactions", "GitHub Actions"), ("amazonwebservices", "AWS"), ("cloudflare", "Cloudflare")])]
+
+
+def tools(t, w, size, columns, left, step, row, head):
+    """Groups of logos. left is where logos start, head is the room a group name takes above them (0: beside)."""
+    o, y = [], size * .4
+    for i, (group, items) in enumerate(TOOLS):
+        if i:
+            o.append(f'<path d="M14 {y:.1f}H{w - 14}" stroke="{t["line"]}" stroke-width="1.500" opacity=".5"/>'); y += row * .3
+        o.append(text(strong, group, size, 14, y + (head or row) * .5 + size * .35, t["ink"])); y += head
+        for j, (icon, name) in enumerate(items):
+            x, cy = left + j % columns * step, y + (j // columns + .5) * row; k = size * 1.45 / 24
+            o += [f'<path transform="translate({x:.1f} {cy - 12 * k:.1f}) scale({k:.3f})" fill="{t["ink"]}" d="{ICONS[icon]}"/>',
+                  text(regular, name, size, x + size * 1.95, cy + size * .35, t["ink"])]
+        y += -(-len(items) // columns) * row + row * .3
+    return "".join(o), round(y)
+
+
+NAMES = "Tools. " + ". ".join(f"{g}: {', '.join(n for _, n in items)}" for g, items in TOOLS)
+for name, spec in (("tools", (1600, 29, 4, 420, 295, 84, 0)), ("tools-phone", (780, 34, 2, 14, 390, 92, 76))):
+    h = tools(THEMES["light"], *spec)[1]
+    save(HERE.parent / "assets", name, spec[0], h, lambda t: f'<rect width="{spec[0]}" height="{h}" fill="{t["bg"]}"/>' + tools(t, *spec)[0], THEMES, NAMES)

@@ -15,6 +15,17 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+
+      - name: Draw the activity card
+        continue-on-error: true
+        run: |
+          pip install --quiet fonttools==4.66.1 uharfbuzz==0.57.0
+          python design/metrics.py sambovix
+
       - name: Generate Top Languages SVG (public + private)
         uses: stats-organization/github-readme-stats-action@v2
         with:
@@ -28,5 +39,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/top-langs.svg
-          git diff --staged --quiet || (git commit -m "chore: update language stats" && git push)
+          git add profile/top-langs.svg assets/metrics*.svg
+          git diff --staged --quiet || (git commit -m "chore: update profile stats" && git push)
