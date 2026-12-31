@@ -5,7 +5,7 @@
   <img src="assets/signature-light.svg" width="100%" alt="Mohamed AYATI. The full name is a supply chain. Procurement: a ship brings the raw material that forms M and O. Production: machines turn it into the products that form H and A. Warehousing: a crane stacks the crates that form M, E and D. Delivery: three vehicles leave the depot and their numbered stops draw AYATI. Information system: data from every delivery flows through ERP, data and AI into decisions, which go back to procurement." />
 </picture>
 
-### I work at the intersection of supply chain operations, optimization, and enterprise software. Based in Algiers.
+### I work at the intersection of supply chain operations, information systems, and data-driven decision tools. Based in Algiers.
 
 M2 Supply Chain Management candidate at **HEC Alger** · Open to Supply Chain Systems, Data & ERP opportunities · [devaultos.me](https://devaultos.me)
 
@@ -66,8 +66,8 @@ Outside open source, I configure Odoo ERP/CRM, build custom business web apps, a
   </picture>
   &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sambovix&timezone=Africa/Algiers&ring=5B9DFF&fire=FF9E3D&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=FF9E3D&sideLabels=F0F6FC&dates=9DA9B8&stroke=3A4656&border=3A4656&background=0D1117">
-    <img height="165" src="https://streak-stats.demolab.com/?user=sambovix&timezone=Africa/Algiers&ring=183456&fire=1D62A0&currStreakNum=183456&sideNums=183456&currStreakLabel=1D62A0&sideLabels=334155&dates=64748b&stroke=d0d7de&border=d0d7de&background=ffffff" alt="GitHub contribution streak and total contributions" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/activity-dark.svg">
+    <img height="165" src="profile/activity-light.svg" alt="GitHub contributions over the last year, stacked month by month, with active days and longest streak" />
   </picture>
 </p>
 

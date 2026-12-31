@@ -377,14 +377,15 @@ def button(label, c, solid):
     return round(w), draw
 
 
-NAME = "MOHAMED AYATI as a supply chain: procurement, production, warehousing, delivery, and the information system that steers it"
-save(OUT, "signature", 1520, 976, signature, THEMES, NAME, CSS)
-save(OUT, "signature-phone", 1520, 1060, lambda t: signature(t, True), THEMES, NAME, CSS)
-save(OUT, "system", 1520, 760, system, THEMES, "Supply chain operations connected to operations research, data, AI, ERP and web", CSS)
-save(OUT, "system-phone", 760, 1690, system_phone, THEMES, "Supply chain operations connected to operations research, data, AI, ERP and web", CSS)
-save(OUT, "stack", 1520, 960, stack, THEMES, "Languages and tech stack", CSS)
-save(OUT, "stack-phone", 760, 1900, stack_phone, THEMES, "Languages and tech stack", CSS)
-for n, f, a, b, ti in (("waypoint", waypoint, (1520, 700), (760, 1000), "RouteOptim: optimized delivery routes in Algiers"), ("routezone", network, (1520, 640), (760, 900), "routezone: two-echelon warehouse network in Algeria")):
-    save(OUT, n, *a, f, POSTER, ti, CSS); save(OUT, n + "-phone", *b, lambda t, f=f: f(t, True), POSTER, ti, CSS)
-for n, l, c, s in (("site", "devaultos.me", "blue", True), ("linkedin", "LinkedIn", "blue", False), ("x", "X", "blue", False), ("mail", "contact@devaultos.me", "orange", False)):
-    w, d = button(l, c, s); save(OUT, "link-" + n, w, 72, d, THEMES, l, "@keyframes beat{0%{transform:scale(1);opacity:.8}60%,100%{transform:scale(2);opacity:0}}.s{transform-box:fill-box;transform-origin:center}")
+if __name__ == "__main__":
+    NAME = "MOHAMED AYATI as a supply chain: procurement, production, warehousing, delivery, and the information system that steers it"
+    save(OUT, "signature", 1520, 976, signature, THEMES, NAME, CSS)
+    save(OUT, "signature-phone", 1520, 1060, lambda t: signature(t, True), THEMES, NAME, CSS)
+    save(OUT, "system", 1520, 760, system, THEMES, "Supply chain operations connected to operations research, data, AI, ERP and web", CSS)
+    save(OUT, "system-phone", 760, 1690, system_phone, THEMES, "Supply chain operations connected to operations research, data, AI, ERP and web", CSS)
+    save(OUT, "stack", 1520, 960, stack, THEMES, "Languages and tech stack", CSS)
+    save(OUT, "stack-phone", 760, 1900, stack_phone, THEMES, "Languages and tech stack", CSS)
+    for n, f, a, b, ti in (("waypoint", waypoint, (1520, 700), (760, 1000), "RouteOptim: optimized delivery routes in Algiers"), ("routezone", network, (1520, 640), (760, 900), "routezone: two-echelon warehouse network in Algeria")):
+        save(OUT, n, *a, f, POSTER, ti, CSS); save(OUT, n + "-phone", *b, lambda t, f=f: f(t, True), POSTER, ti, CSS)
+    for n, l, c, s in (("site", "devaultos.me", "blue", True), ("linkedin", "LinkedIn", "blue", False), ("x", "X", "blue", False), ("mail", "contact@devaultos.me", "orange", False)):
+        w, d = button(l, c, s); save(OUT, "link-" + n, w, 72, d, THEMES, l, "@keyframes beat{0%{transform:scale(1);opacity:.8}60%,100%{transform:scale(2);opacity:0}}.s{transform-box:fill-box;transform-origin:center}")
