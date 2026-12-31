@@ -1,6 +1,6 @@
 # Mohamed AYATI
 
-I work at the intersection of supply chain operations, information systems, and data-driven decision tools. M2 Supply Chain Management candidate at **HEC Alger**, based in Algiers.
+I work at the intersection of supply chain operations, information systems, and data-driven decision tools. M2 Supply Chain Management student at **HEC Alger**, based in Algiers.
 
 Open to Supply Chain Systems, Data & ERP opportunities: [contact@devaultos.me](mailto:contact@devaultos.me)
 
