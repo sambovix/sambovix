@@ -19,7 +19,7 @@ Open to Supply Chain Systems, Data & ERP opportunities: [contact@devaultos.me](m
   </picture>
 </a>
 
-**Solution:** a fleet routing solver for five problem variants, from a single tour to time windows, several depots, and pickup and delivery (PD).
+**Solution:** a fleet routing solver for five problem variants, from a single tour to time windows, several depots, and pickup and delivery (PDP).
 
 **Result:** 40.3% less distance on 19 sample deliveries in Algiers, against a simple baseline that follows the list order.
 
